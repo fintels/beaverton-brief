@@ -1,0 +1,230 @@
+{
+ "date": "2026-12-01",
+ "title": "Nafisa Fai wins Washington County chair race as election results are certified",
+ "dek": "Plus tonight's Beaverton council hearing on doubling the hotel tax, Monday's high winds and power outages, a study of Tualatin Valley water bills, and a foggy start to December.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Monday's high winds knocked out power across Washington County"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Two new liquor license listings, in Tigard and Sherwood"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Car-storage yard appeal is heard Wednesday"
+  },
+  {
+   "section": "Around town",
+   "title": "Two holiday shows will benefit Hillsboro arts"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=279"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13315"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13312"
+  },
+  {
+   "government": "Washington County",
+   "body": "Housing Authority Board of Directors",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13314"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Developmental Disabilities Council",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13762"
+  }
+ ],
+ "recently_met": [],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Little John's",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "15631 SW OREGON ST SHERWOOD OR  97140"
+   },
+   {
+    "name": "Crazy Sushi",
+    "type": "Limited On-Premises Sales",
+    "address": "7197 SW DARTMOUTH ST TIGARD OR  97223-7617"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "XPLORE PDX",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "16365 NW TWIN OAKS DR BEAVERTON OR  97006",
+    "expires": "2026-12-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  },
+  {
+   "title": "APP2026-00898 Appeal of Director's Decision to Approve Kaiser Auto Storage Yard Design Review Two",
+   "updated": "2026-11-05",
+   "nac": "Central Beaverton"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-01T11:44:00+00:00",
+   "yesterday_high": "57",
+   "yesterday_low": "46",
+   "normal_high": "50",
+   "normal_low": "38",
+   "record_high": "61",
+   "record_high_year": "2012",
+   "rain_yesterday": "0.43",
+   "rain_month": "4.75",
+   "rain_month_normal": "5.45",
+   "rain_water_year": "6.79",
+   "rain_water_year_normal": "8.87",
+   "rain_water_year_departure": "-2.08"
+  },
+  "fanno_creek": {
+   "flow_cfs": "35.1",
+   "as_of": "2026-12-01T08:45:00.000-08:00",
+   "stage_ft": "2.73"
+  },
+  "air": {
+   "us_aqi": 24,
+   "pm2_5": 11.7,
+   "as_of": "2026-12-01T09:00"
+  },
+  "sun": {
+   "sunrise": "07:31",
+   "sunset": "16:29",
+   "daylight_hours": 8.97
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Patchy fog before 11am, then a slight chance of rain between 1pm and 4pm. Partly sunny. High near 51, with temperatures falling to around 48 in the afternoon. West northwest wind around 2 mph. Chance of precipitation is 20%."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Patchy fog after 9pm. Partly cloudy, with a low around 38. Wind around 0 mph."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 24,
+  "sources": 25,
+  "news_scanned": 193,
+  "flashalert_scanned": 339,
+  "meetings_tracked": 10,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 0
+ }
+}
