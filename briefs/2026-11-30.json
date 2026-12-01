@@ -1,0 +1,204 @@
+{
+ "date": "2026-11-30",
+ "title": "Beaverton council votes Tuesday on doubling the hotel tax and bidding for the Olympic torch relay",
+ "dek": "Plus the city's plan for a downtown loop, how to comment on Hillsboro's proposed utility rate hikes, a solar-powered flower sculpture in Tigard, and a rainy, gusty Monday.",
+ "top": [
+  {
+   "section": "Schools",
+   "title": "No school closures or delays reported"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "No change in liquor licenses"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Downtown loop aims to connect Old Town and Beaverton Central"
+  },
+  {
+   "section": "Around town",
+   "title": "A 12-foot metal flower opens when the sun is out"
+  },
+  {
+   "section": "Coming up in local government",
+   "title": "How to comment on Hillsboro's proposed utility rate hikes"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🏫 Schools",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 1,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 1",
+     "headline": "Council set to vote on doubling Beaverton's hotel tax, an Olympic torch relay bid, and wider civil-rights protections"
+    }
+   ]
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=279"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13315"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13312"
+  },
+  {
+   "government": "Washington County",
+   "body": "Housing Authority Board of Directors",
+   "date": "2026-12-01",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13314"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13412"
+  }
+ ],
+ "recently_met": [],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "XPLORE PDX",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "16365 NW TWIN OAKS DR BEAVERTON OR  97006",
+    "expires": "2026-12-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  },
+  {
+   "title": "APP2026-00898 Appeal of Director's Decision to Approve Kaiser Auto Storage Yard Design Review Two",
+   "updated": "2026-11-05",
+   "nac": "Central Beaverton"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-11-30T11:49:00+00:00",
+   "yesterday_high": "52",
+   "yesterday_low": "46",
+   "normal_high": "50",
+   "normal_low": "38",
+   "record_high": "58",
+   "record_high_year": "1995",
+   "rain_yesterday": "0.26",
+   "rain_month": "4.32",
+   "rain_month_normal": "5.24",
+   "rain_water_year": "6.36",
+   "rain_water_year_normal": "8.66",
+   "rain_water_year_departure": "-2.30"
+  },
+  "fanno_creek": {
+   "flow_cfs": "89.4",
+   "as_of": "2026-11-30T08:45:00.000-08:00",
+   "stage_ft": "3.44"
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Rain. Cloudy. High near 55, with temperatures falling to around 51 in the afternoon. South wind 9 to 17 mph, with gusts as high as 35 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Rain likely. Mostly cloudy. Low around 45, with temperatures rising to around 47 overnight. South southwest wind 3 to 8 mph, with gusts as high as 18 mph. Chance of precipitation is 60%."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 24,
+  "sources": 25,
+  "news_scanned": 180,
+  "flashalert_scanned": 329,
+  "meetings_tracked": 8,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
