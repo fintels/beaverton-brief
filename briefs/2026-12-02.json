@@ -1,0 +1,228 @@
+{
+ "date": "2026-12-02",
+ "title": "Sky Harbour revives its private-jet hangar proposal at Hillsboro Airport",
+ "dek": "Plus lawsuits over short yellow lights at red-light cameras in Tualatin and Sherwood, the sheriff's bait bike tally, tonight's Kaiser Auto storage yard appeal in Beaverton, and the county board's Dec. 8 agenda.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Bait bikes have led to more than 80 arrests since mid-April"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Uniqlo plans two Portland-area stores in 2027"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Sky Harbour revives its Hillsboro Airport hangar proposal"
+  },
+  {
+   "section": "Around town",
+   "title": "\"Christmas at the Reser\" returns Thursday"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 0,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 8",
+     "headline": "County board to adopt its transit plan, renew $11 million in behavioral health funding, and hear an Animal Services cash audit"
+    }
+   ]
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Developmental Disabilities Council",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13762"
+  },
+  {
+   "government": "Washington County",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13412"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-03",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13752"
+  },
+  {
+   "government": "Washington County",
+   "body": "Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC)",
+   "date": "2026-12-03",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13367"
+  },
+  {
+   "government": "Washington County",
+   "body": "Advisory Council on Racial Equity (ACRE)",
+   "date": "2026-12-07",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13328"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Housing Authority Board of Directors",
+   "date": "2026-12-01",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13314"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-01",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13312"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-01",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13315"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-01",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=279"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Little John's",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "15631 SW OREGON ST SHERWOOD OR  97140"
+   }
+  ],
+  "non_renewals": []
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  },
+  {
+   "title": "APP2026-00898 Appeal of Director's Decision to Approve Kaiser Auto Storage Yard Design Review Two",
+   "updated": "2026-11-05",
+   "nac": "Central Beaverton"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-02T11:49:00+00:00",
+   "yesterday_high": "53",
+   "yesterday_low": "40",
+   "normal_high": "49",
+   "normal_low": "38",
+   "record_high": "63",
+   "record_high_year": "2021",
+   "rain_yesterday": "T",
+   "rain_month": "T",
+   "rain_month_normal": "0.21",
+   "rain_water_year": "6.79",
+   "rain_water_year_normal": "9.08",
+   "rain_water_year_departure": "-2.29"
+  },
+  "fanno_creek": {
+   "flow_cfs": "13.6",
+   "as_of": "2026-12-02T08:45:00.000-08:00",
+   "stage_ft": "2.33"
+  },
+  "air": {
+   "us_aqi": 74,
+   "pm2_5": 22.8,
+   "as_of": "2026-12-02T09:00"
+  },
+  "sun": {
+   "sunrise": "07:32",
+   "sunset": "16:29",
+   "daylight_hours": 8.94
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Areas of fog before noon. Mostly cloudy. High near 46, with temperatures falling to around 44 in the afternoon. Wind around 0 mph."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Patchy fog between 9pm and 11pm, then a chance of rain between midnight and 2am, then rain and patchy fog. Cloudy. Low around 38, with temperatures rising to around 41 overnight. East southeast wind around 1 mph. Chance of precipitation is 90%. New rainfall amounts less than a tenth of an inch possible."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 24,
+  "sources": 25,
+  "news_scanned": 212,
+  "flashalert_scanned": 346,
+  "meetings_tracked": 12,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
