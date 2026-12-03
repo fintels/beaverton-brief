@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-03",
+ "title": "Beaverton doubles its lodging tax to support the arts",
+ "dek": "Plus Uniqlo picks Washington Square for one of its first Oregon stores, Sky Harbour's Hillsboro hangar plan may skip a public hearing, Gov. Kotek's $45 billion budget, and the county board's Dec. 8 agenda.",
+ "top": [
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Uniqlo is coming to Washington Square"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Sky Harbour's Hillsboro hangar plan could be approved without a public hearing"
+  },
+  {
+   "section": "Around town",
+   "title": "Beaverton is doubling the tax it charges overnight visitors"
+  },
+  {
+   "section": "Around Oregon",
+   "title": "Kotek proposes a $45 billion budget"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🏫 Schools",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 8,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 0,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 8",
+     "headline": "County board to adopt its transit plan, renew $11 million in behavioral health funding, and raise staff limits for settling claims"
+    }
+   ]
+  },
+  {
+   "name": "🗺️ Around Oregon",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-03",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13752"
+  },
+  {
+   "government": "Washington County",
+   "body": "Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC)",
+   "date": "2026-12-03",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13367"
+  },
+  {
+   "government": "Washington County",
+   "body": "Advisory Council on Racial Equity (ACRE)",
+   "date": "2026-12-07",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13328"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13290"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  },
+  {
+   "government": "Washington County",
+   "body": "Strengthening Participation and Reaching Communities (SPARC) Joint Districts 2&4",
+   "date": "2026-12-10",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13760"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13412"
+  },
+  {
+   "government": "Washington County",
+   "body": "Developmental Disabilities Council",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13762"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Housing Authority Board of Directors",
+   "date": "2026-12-01",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13314"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-01",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13312"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Little John's",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "15631 SW OREGON ST SHERWOOD OR  97140"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "MONTINORE ESTATE",
+    "type": "WINERY - CONSUMPTION",
+    "address": "3663 SW DILLEY RD FOREST GROVE OR  97116-8516",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "XPLORE PDX",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "16365 NW TWIN OAKS DR BEAVERTON OR  97006",
+    "expires": "2026-12-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  },
+  {
+   "title": "APP2026-00898 Appeal of Director's Decision to Approve Kaiser Auto Storage Yard Design Review Two",
+   "updated": "2026-11-05",
+   "nac": "Central Beaverton"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-03T11:50:00+00:00",
+   "yesterday_high": "45",
+   "yesterday_low": "38",
+   "normal_high": "49",
+   "normal_low": "38",
+   "record_high": "62",
+   "record_high_year": "1958",
+   "rain_yesterday": "0.00",
+   "rain_month": "0.00",
+   "rain_month_normal": "0.41",
+   "rain_water_year": "6.79",
+   "rain_water_year_normal": "9.28",
+   "rain_water_year_departure": "-2.49"
+  },
+  "air": {
+   "us_aqi": 83,
+   "pm2_5": 8.9,
+   "as_of": "2026-12-03T09:00"
+  },
+  "sun": {
+   "sunrise": "07:33",
+   "sunset": "16:28",
+   "daylight_hours": 8.92
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Rain likely and patchy fog. Mostly cloudy. High near 50, with temperatures falling to around 47 in the afternoon. Southeast wind 1 to 6 mph. Chance of precipitation is 70%. New rainfall amounts between a tenth and quarter of an inch possible."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "A chance of rain before 7pm, then patchy fog between 8pm and 5am, then patchy fog and a slight chance of rain. Mostly cloudy, with a low around 40. East wind 0 to 3 mph. Chance of precipitation is 30%."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 22,
+  "sources": 23,
+  "news_scanned": 225,
+  "flashalert_scanned": 347,
+  "meetings_tracked": 14,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
