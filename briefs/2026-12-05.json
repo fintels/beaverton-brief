@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-05",
+ "title": "Tigard parents ask school district to slow down as elementary closure vote nears",
+ "dek": "Plus two arrests in the Hillsboro quinceañera shooting, a 14-year sentence in a Tigard apartment attack, the accused in a 1994 Gaston cold case dies before trial, and the county board moves its rules overhaul to a separate vote Tuesday.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Two arrested in Hillsboro quinceañera drive-by shooting"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "No change in liquor or business lists"
+  },
+  {
+   "section": "Development & land use",
+   "title": "No changes on Beaverton's development list"
+  },
+  {
+   "section": "Around town",
+   "title": "Kid-run holiday markets in Beaverton and Hillsboro"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 6,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 0,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 8",
+     "headline": "County board to vote separately on new meeting rules and a complaints procedure for commissioners, plus Jerry Willey as chair"
+    }
+   ]
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council Special Meeting",
+   "date": "2026-12-07",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=291"
+  },
+  {
+   "government": "Washington County",
+   "body": "Advisory Council on Racial Equity (ACRE)",
+   "date": "2026-12-07",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13328"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13290"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors Work Session",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13462"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13235"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC)",
+   "date": "2026-12-03",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13367"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-03",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13752"
+  },
+  {
+   "government": "Washington County",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13412"
+  },
+  {
+   "government": "Washington County",
+   "body": "Developmental Disabilities Council",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13762"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=289"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Little John's",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "15631 SW OREGON ST SHERWOOD OR  97140"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "MONTINORE ESTATE",
+    "type": "WINERY - CONSUMPTION",
+    "address": "3663 SW DILLEY RD FOREST GROVE OR  97116-8516",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "XPLORE PDX",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "16365 NW TWIN OAKS DR BEAVERTON OR  97006",
+    "expires": "2026-12-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  },
+  {
+   "title": "APP2026-00898 Appeal of Director's Decision to Approve Kaiser Auto Storage Yard Design Review Two",
+   "updated": "2026-11-05",
+   "nac": "Central Beaverton"
+  }
+ ],
+ "valley": {
+  "fanno_creek": {
+   "flow_cfs": "9.78",
+   "as_of": "2026-12-05T08:45:00.000-08:00",
+   "stage_ft": "2.23"
+  },
+  "air": {
+   "us_aqi": 84,
+   "pm2_5": 24.4,
+   "as_of": "2026-12-05T09:00"
+  },
+  "sun": {
+   "sunrise": "07:35",
+   "sunset": "16:28",
+   "daylight_hours": 8.88
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Areas of fog before 1pm. Mostly cloudy. High near 49, with temperatures falling to around 47 in the afternoon. North northeast wind around 1 mph."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Cloudy, with a low around 38. Wind around 0 mph."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 21,
+  "sources": 23,
+  "news_scanned": 203,
+  "flashalert_scanned": 323,
+  "meetings_tracked": 17,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
