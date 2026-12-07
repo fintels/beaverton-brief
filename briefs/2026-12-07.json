@@ -1,0 +1,267 @@
+{
+ "date": "2026-12-07",
+ "title": "County board votes Tuesday on new meeting rules, a complaints procedure for commissioners and a new chair",
+ "dek": "Plus a magnifying mirror sets papers smoldering in a Beaverton home, a driver tears up a Forest Grove park, two new liquor applications in Tigard and Forest Grove, and a week of holiday shows at The Reser.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Magnifying mirror sets papers smoldering in Beaverton home"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Two new liquor applications"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Scholls Ferry Apartments tree-plan extension"
+  },
+  {
+   "section": "Around town",
+   "title": "Holiday horror stories wanted at the Beaverton library"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 0,
+   "cards": []
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council Special Meeting",
+   "date": "2026-12-07",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=291"
+  },
+  {
+   "government": "Washington County",
+   "body": "Advisory Council on Racial Equity (ACRE)",
+   "date": "2026-12-07",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13328"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13290"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors Work Session",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13462"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-08",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13235"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Washington County Coordinating Committee - Transportation Advisory Committee (WCCC-TAC)",
+   "date": "2026-12-03",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13367"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-03",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13752"
+  },
+  {
+   "government": "Washington County",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13412"
+  },
+  {
+   "government": "Washington County",
+   "body": "Developmental Disabilities Council",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13762"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "Planning Commission",
+   "date": "2026-12-02",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=289"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Hampton Inn & Suites Portland Tigard",
+    "type": "Off-Premises Sales",
+    "address": "11799 SW 69TH AVE TIGARD OR  97223-8545"
+   },
+   {
+    "name": "Mini Mart",
+    "type": "Off-Premises Sales",
+    "address": "2705 PACIFIC AVE FOREST GROVE OR  97116-1845"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "MONTINORE ESTATE",
+    "type": "WINERY - CONSUMPTION",
+    "address": "3663 SW DILLEY RD FOREST GROVE OR  97116-8516",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "XPLORE PDX",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "16365 NW TWIN OAKS DR BEAVERTON OR  97006",
+    "expires": "2026-12-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-07T11:43:00+00:00",
+   "yesterday_high": "50",
+   "yesterday_low": "38",
+   "normal_high": "48",
+   "normal_low": "37",
+   "record_high": "60",
+   "record_high_year": "1988",
+   "rain_yesterday": "0.00",
+   "rain_month": "0.29",
+   "rain_month_normal": "1.20",
+   "rain_water_year": "7.08",
+   "rain_water_year_normal": "10.07",
+   "rain_water_year_departure": "-2.99"
+  },
+  "fanno_creek": {
+   "flow_cfs": "6.24",
+   "as_of": "2026-12-07T07:45:00.000-08:00",
+   "stage_ft": "2.12"
+  },
+  "air": {
+   "us_aqi": 61,
+   "pm2_5": 17.9,
+   "as_of": "2026-12-07T08:00"
+  },
+  "sun": {
+   "sunrise": "07:37",
+   "sunset": "16:27",
+   "daylight_hours": 8.84
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Patchy fog before 10am. Mostly cloudy. High near 48, with temperatures falling to around 46 in the afternoon. South wind around 1 mph."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "A chance of rain after 4am. Mostly cloudy. Low around 41, with temperatures rising to around 45 overnight. South southeast wind 1 to 5 mph. Chance of precipitation is 30%."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 29,
+  "sources": 29,
+  "news_scanned": 286,
+  "flashalert_scanned": 316,
+  "meetings_tracked": 17,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
