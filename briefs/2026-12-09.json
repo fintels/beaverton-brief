@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-09",
+ "title": "Jerry Willey named chair of Washington County board until Nafisa Fai takes office",
+ "dek": "Plus authorities identify the man who died in the county jail, Beaverton police arrest a man in a stalking case and look for other possible victims, TriMet starts a $5.6 million Beaverton Transit Center makeover, and the county board takes up a $1.1 million sheriff's drone expansion Dec. 15.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Man who died in county jail identified"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Liquor lists unchanged"
+  },
+  {
+   "section": "Development & land use",
+   "title": "$5.6 million makeover for Beaverton Transit Center"
+  },
+  {
+   "section": "Around town",
+   "title": "A holiday market for procrastinators"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 1,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "County board to vote on a $1.1 million sheriff's drone expansion, a $14.05 million Hillsboro building purchase and $14.05 million toward TV Highway transit"
+    }
+   ]
+  },
+  {
+   "name": "🗺️ Around Oregon",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "Washington County",
+   "body": "Strengthening Participation and Reaching Communities (SPARC) Joint Districts 2&4",
+   "date": "2026-12-10",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13760"
+  },
+  {
+   "government": "Washington County",
+   "body": "Garbage and Recycling Advisory Committee",
+   "date": "2026-12-10",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13551"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13464"
+  },
+  {
+   "government": "Washington County",
+   "body": "Land Use Hearings",
+   "date": "2026-12-17",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13510"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13235"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13462"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13290"
+  },
+  {
+   "government": "Washington County",
+   "body": "Advisory Council on Racial Equity (ACRE)",
+   "date": "2026-12-07",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13328"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Hampton Inn & Suites Portland Tigard",
+    "type": "Off-Premises Sales",
+    "address": "11799 SW 69TH AVE TIGARD OR  97223-8545"
+   },
+   {
+    "name": "Mini Mart",
+    "type": "Off-Premises Sales",
+    "address": "2705 PACIFIC AVE FOREST GROVE OR  97116-1845"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "MONTINORE ESTATE",
+    "type": "WINERY - CONSUMPTION",
+    "address": "3663 SW DILLEY RD FOREST GROVE OR  97116-8516",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "XPLORE PDX",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "16365 NW TWIN OAKS DR BEAVERTON OR  97006",
+    "expires": "2026-12-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-10T02:21:00+00:00",
+   "yesterday_high": "58",
+   "yesterday_low": "50",
+   "normal_high": "48",
+   "normal_low": "37",
+   "record_high": "60",
+   "record_high_year": "1987",
+   "rain_yesterday": null,
+   "rain_month": "0.64",
+   "rain_month_normal": "1.77",
+   "rain_water_year": "7.43",
+   "rain_water_year_normal": "10.64",
+   "rain_water_year_departure": "-3.21"
+  },
+  "fanno_creek": {
+   "flow_cfs": "44.2",
+   "as_of": "2026-12-09T18:45:00.000-08:00",
+   "stage_ft": "2.87"
+  },
+  "air": {
+   "us_aqi": 45,
+   "pm2_5": 4.3,
+   "as_of": "2026-12-09T19:00"
+  },
+  "sun": {
+   "sunrise": "07:39",
+   "sunset": "16:27",
+   "daylight_hours": 8.8
+  }
+ },
+ "forecast": [
+  {
+   "name": "Tonight",
+   "forecast": "Cloudy, with a low around 52. South wind around 7 mph, with gusts as high as 18 mph."
+  },
+  {
+   "name": "Thursday",
+   "forecast": "Rain between 7am and 4pm, then a chance of rain showers. Cloudy. High near 54, with temperatures falling to around 45 in the afternoon. Southwest wind 5 to 13 mph, with gusts as high as 28 mph. Chance of precipitation is 100%. New rainfall amounts between a quarter and half of an inch possible."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 30,
+  "sources": 30,
+  "news_scanned": 286,
+  "flashalert_scanned": 344,
+  "meetings_tracked": 20,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
