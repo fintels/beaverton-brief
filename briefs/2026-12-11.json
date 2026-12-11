@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-11",
+ "title": "Beaverton council Tuesday: $12.3 million Denney Road deal, a new economic plan and next year's work plan",
+ "dek": "Plus Washington County is sued over a teen's death tied to a former corrections officer, North Plains votes on a recall Tuesday, Tigard will pave over its Universal Plaza splash pad, and a $128 million Powerball ticket was sold in Forest Grove.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Wrongful death suit against the county"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Liquor lists unchanged"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Tigard will pave over its Universal Plaza splash pad"
+  },
+  {
+   "section": "Around town",
+   "title": "Kwanzaa celebration Dec. 19"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 6,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 1,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "Beaverton council: $12.3 million Denney Road deal, new economic development plan, 24-project council work plan"
+    },
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "County board: $1.1 million sheriff's drone expansion, $14.05 million Hillsboro building purchase, $14.05 million toward TV Highway transit"
+    },
+    {
+     "kicker": "What They'll Decide · Thu Dec 17",
+     "headline": "Hearings officer: appeal of a denied six-cottage cluster on SW Washington Drive, and an appeal of a Bull Mountain tree-removal permit"
+    }
+   ]
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=280"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13464"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13288"
+  },
+  {
+   "government": "Washington County",
+   "body": "Behavioral Health Council",
+   "date": "2026-12-16",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13764"
+  },
+  {
+   "government": "Washington County",
+   "body": "Land Use Hearings",
+   "date": "2026-12-17",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13510"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Garbage and Recycling Advisory Committee",
+   "date": "2026-12-10",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13551"
+  },
+  {
+   "government": "Washington County",
+   "body": "Strengthening Participation and Reaching Communities (SPARC) Joint Districts 2&4",
+   "date": "2026-12-10",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13760"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13235"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13462"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "Hampton Inn & Suites Portland Tigard",
+    "type": "Off-Premises Sales",
+    "address": "11799 SW 69TH AVE TIGARD OR  97223-8545"
+   },
+   {
+    "name": "Mini Mart",
+    "type": "Off-Premises Sales",
+    "address": "2705 PACIFIC AVE FOREST GROVE OR  97116-1845"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "MONTINORE ESTATE",
+    "type": "WINERY - CONSUMPTION",
+    "address": "3663 SW DILLEY RD FOREST GROVE OR  97116-8516",
+    "expires": "2027-03-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-11T11:42:00+00:00",
+   "yesterday_high": "58",
+   "yesterday_low": "42",
+   "normal_high": "47",
+   "normal_low": "37",
+   "record_high": "65",
+   "record_high_year": "1993",
+   "rain_yesterday": "0.28",
+   "rain_month": "0.92",
+   "rain_month_normal": "1.96",
+   "rain_water_year": "7.71",
+   "rain_water_year_normal": "10.83",
+   "rain_water_year_departure": "-3.12"
+  },
+  "fanno_creek": {
+   "flow_cfs": "34.4",
+   "as_of": "2026-12-11T08:45:00.000-08:00",
+   "stage_ft": "2.72"
+  },
+  "air": {
+   "us_aqi": 27,
+   "pm2_5": 4.4,
+   "as_of": "2026-12-11T09:00"
+  },
+  "sun": {
+   "sunrise": "07:41",
+   "sunset": "16:27",
+   "daylight_hours": 8.77
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Rain before 5pm. Mostly cloudy. High near 47, with temperatures falling to around 43 in the afternoon. West southwest wind around 5 mph. Chance of precipitation is 80%. New rainfall amounts less than a tenth of an inch possible."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "A slight chance of rain between 8pm and 10pm, then patchy fog. Mostly cloudy. Low around 35, with temperatures rising to around 37 overnight. Southwest wind around 1 mph. Chance of precipitation is 20%."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 30,
+  "sources": 30,
+  "news_scanned": 282,
+  "flashalert_scanned": 340,
+  "meetings_tracked": 16,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
