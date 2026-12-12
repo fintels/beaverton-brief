@@ -1,0 +1,232 @@
+{
+ "date": "2026-12-12",
+ "title": "County board Tuesday: a bigger sheriff's patrol levy for the May 2027 ballot, about $7 a month more for a typical home",
+ "dek": "Plus Beaverton's council takes up the $12.3 million Denney Road deal Tuesday, North Plains votes on a recall the same day, Hillsboro police widen the call for Costco fraud victims, and a Tualatin winter concert tradition returns this weekend.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Sheriff's patrol levy heads to a hearing"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "No new liquor filings"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Denney Road and transportation spending at council Tuesday"
+  },
+  {
+   "section": "Around town",
+   "title": "\"Winter Songs\" returns to Tualatin"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 1,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "County board: sheriff's patrol levy for the May ballot, $1.1 million drone expansion, $14.05 million Hillsboro building, $14.05 million toward TV Highway transit"
+    },
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "Beaverton council: $12.3 million Denney Road deal, new economic development plan, 24-project council work plan"
+    },
+    {
+     "kicker": "What They'll Decide · Thu Dec 17",
+     "headline": "Hearings officer: appeal of a denied six-cottage cluster on SW Washington Drive, and an appeal of a Bull Mountain tree-removal permit"
+    }
+   ]
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=280"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13464"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13288"
+  },
+  {
+   "government": "Washington County",
+   "body": "Behavioral Health Council",
+   "date": "2026-12-16",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13764"
+  },
+  {
+   "government": "Washington County",
+   "body": "WCCLS Executive Board (Cooperative Library Services)",
+   "date": "2026-12-16",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13582"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Garbage and Recycling Advisory Committee",
+   "date": "2026-12-10",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13551"
+  },
+  {
+   "government": "Washington County",
+   "body": "Strengthening Participation and Reaching Communities (SPARC) Joint Districts 2&4",
+   "date": "2026-12-10",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13760"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13235"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13462"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [],
+  "non_renewals": []
+ },
+ "development": [
+  {
+   "title": "LU22026-00827 Scholls Ferry Apts Tree Plan Extension",
+   "updated": "2026-11-13",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-12T11:42:00+00:00",
+   "yesterday_high": "48",
+   "yesterday_low": "40",
+   "normal_high": "47",
+   "normal_low": "36",
+   "record_high": "64",
+   "record_high_year": "2014",
+   "rain_yesterday": "0.16",
+   "rain_month": "1.08",
+   "rain_month_normal": "2.14",
+   "rain_water_year": "7.87",
+   "rain_water_year_normal": "11.01",
+   "rain_water_year_departure": "-3.14"
+  },
+  "fanno_creek": {
+   "flow_cfs": "23.2",
+   "as_of": "2026-12-12T07:45:00.000-08:00",
+   "stage_ft": "2.53"
+  },
+  "air": {
+   "us_aqi": 44,
+   "pm2_5": 12.1,
+   "as_of": "2026-12-12T08:00"
+  },
+  "sun": {
+   "sunrise": "07:41",
+   "sunset": "16:27",
+   "daylight_hours": 8.76
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Areas of fog before noon. Partly sunny. High near 45, with temperatures falling to around 42 in the afternoon. South southeast wind around 1 mph."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Patchy fog between 7pm and 10pm, then rain likely and patchy fog. Mostly cloudy. Low around 38, with temperatures rising to around 41 overnight. South southeast wind 0 to 6 mph. Chance of precipitation is 60%. New rainfall amounts between a tenth and quarter of an inch possible."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 30,
+  "sources": 30,
+  "news_scanned": 274,
+  "flashalert_scanned": 334,
+  "meetings_tracked": 16,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
