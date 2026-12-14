@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-14",
+ "title": "Beaverton finishes designs for the Loop's first phase; downtown construction starts in 2027",
+ "dek": "Plus 2,000-plus people weigh in on Beaverton schools' $42 million budget gap, in-district transfer applications open, Tuesday's council and county board meetings, and rain tonight before a frosty Tuesday night.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Sheriff's patrol levy vote Tuesday"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays found"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "No new liquor filings or layoff notices"
+  },
+  {
+   "section": "Development & land use",
+   "title": "The Loop: first-phase designs are done, and construction starts in 2027"
+  },
+  {
+   "section": "Around town",
+   "title": "Holiday roundup"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 0,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "County board: sheriff's patrol levy for the May ballot, $1.1 million drone expansion, $14.05 million Hillsboro building, $14.05 million toward TV Highway transit"
+    },
+    {
+     "kicker": "What They'll Decide · Tue Dec 15",
+     "headline": "Beaverton council: $12.3 million Denney Road deal, new economic development plan, 24-project council work plan"
+    },
+    {
+     "kicker": "What They'll Decide · Thu Dec 17",
+     "headline": "Hearings officer: appeal of a denied six-cottage cluster on SW Washington Drive, and an appeal of a Bull Mountain tree-removal permit"
+    }
+   ]
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=280"
+  },
+  {
+   "government": "Washington County",
+   "body": "Board of County Commissioners (BCC)",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13289"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13464"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-15",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13288"
+  },
+  {
+   "government": "Washington County",
+   "body": "Behavioral Health Council",
+   "date": "2026-12-16",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13764"
+  },
+  {
+   "government": "Washington County",
+   "body": "WCCLS Executive Board (Cooperative Library Services)",
+   "date": "2026-12-16",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13582"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "Garbage and Recycling Advisory Committee",
+   "date": "2026-12-10",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13551"
+  },
+  {
+   "government": "Washington County",
+   "body": "Strengthening Participation and Reaching Communities (SPARC) Joint Districts 2&4",
+   "date": "2026-12-10",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13760"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13235"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors Work Session",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13462"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-08",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13463"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [],
+  "non_renewals": []
+ },
+ "development": [],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-14T12:01:00+00:00",
+   "yesterday_high": "50",
+   "yesterday_low": "40",
+   "normal_high": "47",
+   "normal_low": "36",
+   "record_high": "61",
+   "record_high_year": "1977",
+   "rain_yesterday": "0.26",
+   "rain_month": "1.36",
+   "rain_month_normal": "2.52",
+   "rain_water_year": "8.15",
+   "rain_water_year_normal": "11.39",
+   "rain_water_year_departure": "-3.24"
+  },
+  "fanno_creek": {
+   "flow_cfs": "22.1",
+   "as_of": "2026-12-14T07:45:00.000-08:00",
+   "stage_ft": "2.51"
+  },
+  "air": {
+   "us_aqi": 51,
+   "pm2_5": 9.1,
+   "as_of": "2026-12-14T08:00"
+  },
+  "sun": {
+   "sunrise": "07:43",
+   "sunset": "16:28",
+   "daylight_hours": 8.74
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Mostly cloudy. High near 54, with temperatures falling to around 52 in the afternoon. South wind 2 to 6 mph."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Rain between 7pm and 4am, then a chance of rain showers. Mostly cloudy, with a low around 42. Southwest wind 2 to 12 mph, with gusts as high as 23 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 30,
+  "sources": 30,
+  "news_scanned": 247,
+  "flashalert_scanned": 323,
+  "meetings_tracked": 16,
+  "dev_projects": 454,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
