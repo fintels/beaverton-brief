@@ -1,0 +1,266 @@
+{
+ "date": "2026-12-17",
+ "title": "County commissioners vote to ask voters for a higher sheriff's patrol levy",
+ "dek": "Plus Beaverton police seek more possible victims in a child sex abuse case, TVF&R names a new fire chief, the county opens applications for a commission seat, and a soaking rain arrives tonight.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Beaverton police seek more possible victims in child sex abuse case"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays reported"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "New on the liquor non-renewal list: Vivi's Vietnamese Noodle House"
+  },
+  {
+   "section": "Development & land use",
+   "title": "Land-use appeals this morning"
+  },
+  {
+   "section": "Around town",
+   "title": "This week"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 2,
+   "cards": [
+    {
+     "kicker": "What They'll Decide · Thu Dec 17",
+     "headline": "Hearings officer: appeal of a denied six-cottage cluster on SW Washington Drive, and an appeal of a Bull Mountain tree-removal permit"
+    }
+   ]
+  },
+  {
+   "name": "🗺️ Around Oregon",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [
+  {
+   "government": "Washington County",
+   "body": "Homeless Solutions Advisory Council",
+   "date": "2026-12-17",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13341"
+  },
+  {
+   "government": "Washington County",
+   "body": "Land Use Hearings",
+   "date": "2026-12-17",
+   "when": "upcoming",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13510"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-18",
+   "when": "upcoming",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=293"
+  }
+ ],
+ "recently_met": [
+  {
+   "government": "Washington County",
+   "body": "WCCLS Executive Board (Cooperative Library Services)",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13582"
+  },
+  {
+   "government": "Washington County",
+   "body": "Behavioral Health Council",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13764"
+  },
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=292"
+  },
+  {
+   "government": "Washington County",
+   "body": "BCC Work Session",
+   "date": "2026-12-15",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13288"
+  },
+  {
+   "government": "Washington County",
+   "body": "Clean Water Services (CWS) Board of Directors",
+   "date": "2026-12-15",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13464"
+  }
+ ],
+ "openings": {
+  "new_businesses": 242,
+  "liquor_applications": [
+   {
+    "name": "AscendArc",
+    "type": "Industrial Alcohol Authority",
+    "address": "14344 SW 72ND AVE TIGARD OR  97224-8011"
+   },
+   {
+    "name": "Quailhurst Vineyard Estate",
+    "type": "Winery - Consumption",
+    "address": "16031 SW PLEASANT HILL RD SHERWOOD OR  97140-7204"
+   },
+   {
+    "name": "FEAST UTOPIA",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "6035 SW MURRAY BLVD BEAVERTON OR  97008-4423"
+   },
+   {
+    "name": "Hampton Inn & Suites Portland Tigard",
+    "type": "Off-Premises Sales",
+    "address": "11799 SW 69TH AVE TIGARD OR  97223-8545"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "WILD ROOTS WINES",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "9585 SW WASHINGTON SQUARE RD # 26, TIGARD OR  97223-4450",
+    "expires": "2027-09-30"
+   },
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "VIVI'S VIETNAMESE NOODLE HOUSE",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "2401 NE CORNELL RD STE E, HILLSBORO OR  97124-5979",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "Fox Hollow PUD Minor Modification LU22026-00711",
+   "updated": "2026-12-16",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-17T11:41:00+00:00",
+   "yesterday_high": "45",
+   "yesterday_low": "37",
+   "normal_high": "47",
+   "normal_low": "36",
+   "record_high": "60",
+   "record_high_year": "1974",
+   "rain_yesterday": "MM",
+   "rain_month": "1.67",
+   "rain_month_normal": "3.08",
+   "rain_water_year": "8.46",
+   "rain_water_year_normal": "11.95",
+   "rain_water_year_departure": "-3.49"
+  },
+  "fanno_creek": {
+   "flow_cfs": "37.6",
+   "as_of": "2026-12-17T07:45:00.000-08:00",
+   "stage_ft": "2.77"
+  },
+  "air": {
+   "us_aqi": 60,
+   "pm2_5": 15.5,
+   "as_of": "2026-12-17T08:00"
+  },
+  "sun": {
+   "sunrise": "07:45",
+   "sunset": "16:29",
+   "daylight_hours": 8.72
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Patchy fog before 11am, then a slight chance of rain. Mostly cloudy. High near 50, with temperatures falling to around 48 in the afternoon. South southeast wind 0 to 3 mph. Chance of precipitation is 20%. New rainfall amounts less than a tenth of an inch possible."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Rain. Cloudy. Low around 46, with temperatures rising to around 48 overnight. South wind 5 to 8 mph, with gusts as high as 21 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 29,
+  "sources": 30,
+  "news_scanned": 274,
+  "flashalert_scanned": 338,
+  "meetings_tracked": 12,
+  "dev_projects": 455,
+  "new_businesses": 242,
+  "capital_in_progress": 40
+ }
+}
