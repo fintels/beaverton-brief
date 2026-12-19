@@ -1,0 +1,239 @@
+{
+ "date": "2026-12-19",
+ "title": "Car crashes into a classroom at the new Beaverton High School; no one inside is hurt",
+ "dek": "Plus a class-action suit over Beaverton's red-light cameras, an excavator stolen from a Tigard job site, Hillsboro raises utility fees, and rain turning to rain and snow tonight with up to 2 inches possible.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Car crashes into Beaverton High School classroom; no students or staff hurt"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays reported"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Liquor license applications unchanged"
+  },
+  {
+   "section": "Development & land use",
+   "title": "New filing: TV Highway and 141st/142nd Avenue improvements"
+  },
+  {
+   "section": "Around town",
+   "title": "This weekend and next week"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 5,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🗺️ Around Oregon",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "⚽ Sports",
+   "count": 2,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [],
+ "recently_met": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-18",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=293"
+  },
+  {
+   "government": "Washington County",
+   "body": "Land Use Hearings",
+   "date": "2026-12-17",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13510"
+  },
+  {
+   "government": "Washington County",
+   "body": "Homeless Solutions Advisory Council",
+   "date": "2026-12-17",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13341"
+  },
+  {
+   "government": "Washington County",
+   "body": "WCCLS Executive Board (Cooperative Library Services)",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13582"
+  },
+  {
+   "government": "Washington County",
+   "body": "Behavioral Health Council",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13764"
+  }
+ ],
+ "openings": {
+  "new_businesses": 189,
+  "liquor_applications": [
+   {
+    "name": "AscendArc",
+    "type": "Industrial Alcohol Authority",
+    "address": "14344 SW 72ND AVE TIGARD OR  97224-8011"
+   },
+   {
+    "name": "FEAST UTOPIA",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "6035 SW MURRAY BLVD BEAVERTON OR  97008-4423"
+   },
+   {
+    "name": "Quailhurst Vineyard Estate",
+    "type": "Winery - Consumption",
+    "address": "16031 SW PLEASANT HILL RD SHERWOOD OR  97140-7204"
+   },
+   {
+    "name": "Hampton Inn & Suites Portland Tigard",
+    "type": "Off-Premises Sales",
+    "address": "11799 SW 69TH AVE TIGARD OR  97223-8545"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "WILD ROOTS WINES",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "9585 SW WASHINGTON SQUARE RD # 26, TIGARD OR  97223-4450",
+    "expires": "2027-09-30"
+   },
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "VIVI'S VIETNAMESE NOODLE HOUSE",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "2401 NE CORNELL RD STE E, HILLSBORO OR  97124-5979",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00789 TV Highway and 141st/142nd Avenue Improvements",
+   "updated": "2026-12-18",
+   "nac": "Central Beaverton"
+  },
+  {
+   "title": "Fox Hollow PUD Minor Modification LU22026-00711",
+   "updated": "2026-12-16",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-19T11:41:00+00:00",
+   "yesterday_high": "53",
+   "yesterday_low": "46",
+   "normal_high": "46",
+   "normal_low": "36",
+   "record_high": "60",
+   "record_high_year": "2024",
+   "rain_yesterday": "0.28",
+   "rain_month": "2.19",
+   "rain_month_normal": "3.46",
+   "rain_water_year": "8.98",
+   "rain_water_year_normal": "12.33",
+   "rain_water_year_departure": "-3.35"
+  },
+  "air": {
+   "us_aqi": 49,
+   "pm2_5": 5.7,
+   "as_of": "2026-12-19T10:00"
+  },
+  "sun": {
+   "sunrise": "07:47",
+   "sunset": "16:29",
+   "daylight_hours": 8.71
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Rain and patchy fog. Cloudy. High near 47, with temperatures falling to around 43 in the afternoon. Northeast wind around 1 mph. Chance of precipitation is 100%. New rainfall amounts between a half and three quarters of an inch possible."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "Rain and patchy fog before midnight, then rain and snow. Cloudy, with a low around 38. North wind 0 to 3 mph. Chance of precipitation is 100%. New rainfall amounts between 1 and 2 inches possible."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 28,
+  "sources": 29,
+  "news_scanned": 269,
+  "flashalert_scanned": 330,
+  "meetings_tracked": 10,
+  "dev_projects": 456,
+  "new_businesses": 189,
+  "capital_in_progress": 40
+ }
+}
