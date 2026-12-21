@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-21",
+ "title": "Record rain soaks Hillsboro; falling tree closes Highway 26 near North Plains",
+ "dek": "Plus Washington County's open District 1 commission seat, a Fanno Creek running high, a TV Highway improvement filing, and winter-break events at the library.",
+ "top": [
+  {
+   "section": "Public safety",
+   "title": "Tree falls on car, closing Highway 26 near North Plains"
+  },
+  {
+   "section": "Schools",
+   "title": "No school closures or delays reported"
+  },
+  {
+   "section": "Openings, closings & new businesses",
+   "title": "Liquor license applications unchanged"
+  },
+  {
+   "section": "Development & land use",
+   "title": "TV Highway and 141st/142nd Avenue improvements"
+  },
+  {
+   "section": "Around town",
+   "title": "Winter break at Beaverton City Library"
+  }
+ ],
+ "sections": [
+  {
+   "name": "🚨 Public safety",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏫 Schools",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🍽️ Openings, closings & new businesses",
+   "count": 4,
+   "cards": []
+  },
+  {
+   "name": "🏗️ Development & land use",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🎄 Around town",
+   "count": 3,
+   "cards": []
+  },
+  {
+   "name": "🏛️ Coming up in local government",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🗺️ Around Oregon",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌲 The Valley Today",
+   "count": 1,
+   "cards": []
+  },
+  {
+   "name": "🌧️ Weather",
+   "count": 1,
+   "cards": []
+  }
+ ],
+ "coming_up": [],
+ "recently_met": [
+  {
+   "government": "City of Beaverton",
+   "body": "City Council",
+   "date": "2026-12-18",
+   "when": "recent",
+   "link": "https://beaverton.community.highbond.com/Portal/MeetingInformation.aspx?Id=293"
+  },
+  {
+   "government": "Washington County",
+   "body": "Land Use Hearings",
+   "date": "2026-12-17",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13510"
+  },
+  {
+   "government": "Washington County",
+   "body": "Homeless Solutions Advisory Council",
+   "date": "2026-12-17",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13341"
+  },
+  {
+   "government": "Washington County",
+   "body": "WCCLS Executive Board (Cooperative Library Services)",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13582"
+  },
+  {
+   "government": "Washington County",
+   "body": "Behavioral Health Council",
+   "date": "2026-12-16",
+   "when": "recent",
+   "link": "https://washingtoncounty.civicweb.net/Portal/MeetingInformation.aspx?Id=13764"
+  }
+ ],
+ "openings": {
+  "new_businesses": 189,
+  "liquor_applications": [
+   {
+    "name": "AscendArc",
+    "type": "Industrial Alcohol Authority",
+    "address": "14344 SW 72ND AVE TIGARD OR  97224-8011"
+   },
+   {
+    "name": "FEAST UTOPIA",
+    "type": "Full On-Premises Sales - Commercial",
+    "address": "6035 SW MURRAY BLVD BEAVERTON OR  97008-4423"
+   },
+   {
+    "name": "Quailhurst Vineyard Estate",
+    "type": "Winery - Consumption",
+    "address": "16031 SW PLEASANT HILL RD SHERWOOD OR  97140-7204"
+   }
+  ],
+  "non_renewals": [
+   {
+    "name": "WILD ROOTS WINES",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "9585 SW WASHINGTON SQUARE RD # 26, TIGARD OR  97223-4450",
+    "expires": "2027-09-30"
+   },
+   {
+    "name": "PORTLAND CIDER CO",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "4005 SW ORBIT ST BEAVERTON OR  97005-2072",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "VIVI'S VIETNAMESE NOODLE HOUSE",
+    "type": "FULL ON-PREMISES SALES - COMMERCIAL",
+    "address": "2401 NE CORNELL RD STE E, HILLSBORO OR  97124-5979",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "RIDGEWALKER BREWING COMPANY",
+    "type": "BREWERY PUBLIC HOUSE ADDITIONAL LOCATION",
+    "address": "1921 21ST AVE FOREST GROVE OR  97116-1637",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "2003 MAIN ST # 2, FOREST GROVE OR  97116-2334",
+    "expires": "2027-03-31"
+   },
+   {
+    "name": "DAUNTLESS WINE COMPANY",
+    "type": "WINERY - CONSUMPTION ADDITIONAL LOCATION",
+    "address": "6505 SW OLD HIGHWAY 47 BLDG 1, GASTON OR  97119-9063",
+    "expires": "2027-03-31"
+   }
+  ]
+ },
+ "development": [
+  {
+   "title": "LU22026-00789 TV Highway and 141st/142nd Avenue Improvements",
+   "updated": "2026-12-18",
+   "nac": "Central Beaverton"
+  },
+  {
+   "title": "Fox Hollow PUD Minor Modification LU22026-00711",
+   "updated": "2026-12-16",
+   "nac": "Neighbors Southwest"
+  }
+ ],
+ "valley": {
+  "climate": {
+   "issued": "2026-12-21T11:42:00+00:00",
+   "yesterday_high": "43",
+   "yesterday_low": "34",
+   "normal_high": "46",
+   "normal_low": "36",
+   "record_high": "59",
+   "record_high_year": "1974",
+   "rain_yesterday": "1.53",
+   "rain_month": "4.58",
+   "rain_month_normal": "3.83",
+   "rain_water_year": "11.37",
+   "rain_water_year_normal": "12.70",
+   "rain_water_year_departure": "-1.33"
+  },
+  "fanno_creek": {
+   "flow_cfs": "373",
+   "as_of": "2026-12-21T07:45:00.000-08:00",
+   "stage_ft": "5.46"
+  },
+  "air": {
+   "us_aqi": 33,
+   "pm2_5": 5.1,
+   "as_of": "2026-12-21T09:00"
+  },
+  "sun": {
+   "sunrise": "07:48",
+   "sunset": "16:30",
+   "daylight_hours": 8.71
+  }
+ },
+ "forecast": [
+  {
+   "name": "Today",
+   "forecast": "Rain showers. Mostly cloudy. High near 42, with temperatures falling to around 40 in the afternoon. Southwest wind 3 to 7 mph. Chance of precipitation is 90%. New rainfall amounts between a tenth and quarter of an inch possible."
+  },
+  {
+   "name": "Tonight",
+   "forecast": "A chance of rain showers. Mostly cloudy, with a low around 33. South southwest wind around 3 mph. Chance of precipitation is 50%."
+  }
+ ],
+ "numbers": {
+  "sources_ok": 29,
+  "sources": 29,
+  "news_scanned": 250,
+  "flashalert_scanned": 327,
+  "meetings_tracked": 10,
+  "dev_projects": 456,
+  "new_businesses": 189,
+  "capital_in_progress": 40
+ }
+}
